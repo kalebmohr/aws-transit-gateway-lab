@@ -166,6 +166,7 @@ aws ec2-instance-connect ssh --instance-id [instance id] --os-user ec2-user --co
 
 ### Pinging Other EC2 Instances
 Now that we are SSH'ed into `SPOKE1-VM01`, we can now proceed with testing network connectivity. A couple of security groups were created to allow ICMP traffic on both VPCs. Try pinging the private IPv4 address of the other EC2 instances in the list, and see if they give you a response. (Note: press `CTRL + C` to cancel the command if you feel the replies are coming in endlessly.)
+
 <img width="517" height="169" alt="Screenshot 2026-12-09 at 3 41 43 PM" src="https://github.com/user-attachments/assets/e2df6d4b-02af-4f2f-b6df-1ba5a44e0ec5" />
 
 That is all there is to it for this. I hope you found looking into this repo enjoyable. I had fun doing this lab, and putting it all together. I hope it was educational to some, and I hope it gave others a sneek peak of what I bring to the table.
