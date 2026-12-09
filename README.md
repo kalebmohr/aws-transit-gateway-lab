@@ -141,17 +141,27 @@ As part of the lab, you can verify connectivity between the subnets in each spok
 Let's connect to the EC2 instance `SPOKE1-VM01` using SSH in the cloud shell. (Note: Make sure your region is set to `us-east-1` (Northern Virginia!) or else the SSH might not work. I have had issues with this in the past due to my region being set incorrectly in the AWS console.)
 
 **Step 1:** Open the CloudShell tool in the AWS console.
+
 <img width="1151" height="659" alt="Screenshot 2026-12-09 at 3 27 38 PM" src="https://github.com/user-attachments/assets/4f0688d9-a965-4b1f-ac92-42aca6d67b30" />
+
 **Step 2:** Copy the EC2 instance ID of `SPOKE1-VM01`. You will need it for the command we're going to run in a moment.
+
 <img width="1322" height="415" alt="Screenshot 2026-12-09 at 3 30 00 PM" src="https://github.com/user-attachments/assets/7bbb9ea9-32ea-4543-ac7c-9d1cbcfab7cb" />
+
 **Step 3:** Use the `aws ec2-instance-connect ssh` command utility to connect using SSH. Format your command in this way:
+
 ```bash
 aws ec2-instance-connect ssh --instance-id [instance id] --os-user ec2-user --connection-type eice
 ```
+
 <img width="919" height="308" alt="Screenshot 2026-12-09 at 3 33 20 PM" src="https://github.com/user-attachments/assets/6006fcd3-934c-4ab5-9bb7-f48b983996dd" />
+
 **Step 4:** When prompted, type `yes`:
+
 <img width="772" height="238" alt="Screenshot 2026-12-09 at 3 34 03 PM" src="https://github.com/user-attachments/assets/696deda2-8497-4c29-b214-a85ea237777f" />
+
 **Step 5:** You should now be connected into the EC2 instance.
+
 <img width="619" height="314" alt="Screenshot 2026-12-09 at 3 34 31 PM" src="https://github.com/user-attachments/assets/6e5b5233-234f-4efa-aaaf-cde49105aaf6" />
 
 ### Pinging Other EC2 Instances
